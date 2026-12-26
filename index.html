@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOSA — Pavés &amp; pose artisanale</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="images/png" href="images/logo-mosa.png" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+    <a class="brand" href="#top">
+  <img src="images/logo-mosa.png" alt="Logo Mosa Pavage" class="brand-logo" />
+  <small>Pavés &amp; pose artisanale</small>
+</a>
+      <nav class="navlinks">
+        <a href="#modeles">Modèles &amp; tarifs</a>
+        <a href="#photos">Photos</a>
+        <a href="#devis">Devis rapide</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="tel:+221773024530">77 302 45 30</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Atelier local • Direct producteur</span>
+          <h1>Des pavés solides et esthétiques pour vos cours et allées.</h1>
+          <p>
+            Mosa fabrique et pose vos pavés avec soin, à prix direct. Deux modèles au choix,
+            disponibles en fourniture seule ou avec pose.
+          </p>
+          <div class="actions">
+            <a class="btn orange" href="#devis">Calculer un devis</a>
+            <a class="btn light" href="tel:+221773024530">Appeler le 77 302 45 30</a>
+          </div>
+          <div class="price-strip">
+            <div class="price-mini">
+              <span>Fourniture seule</span>
+              <strong>Dès 5 000 FCFA / m²</strong>
+            </div>
+            <div class="price-mini">
+              <span>Fourniture + Pose</span>
+              <strong>Dès 6 500 FCFA / m²</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <img
+            src="images/pave-fleur-noir-gris.jpeg"
+            alt="Aperçu des pavés Mosa"
+            style="width:100%;height:100%;object-fit:cover;border-radius:18px;display:block;"
+          />
+        </div>
+      </div>
+    </section>
+
+ <section id="photos">
+  <div class="container">
+    <figure>
+      <img src="images/pave-fleur-rouge-blanc.jpeg" alt="Motif floral - rouge &amp; blanc" />
+      <figcaption>Motif floral - rouge &amp; blanc</figcaption>
+    </figure>
+    <figure>
+      <img src="images/pave-chevron-3d-exemple.jpeg" alt="Motif géométrique - chevron" />
+      <figcaption>Motif géométrique - chevron</figcaption>
+    </figure>
+    <figure>
+      <img src="images/pave-fleur-detail.jpeg" alt="Détail du motif floral" />
+      <figcaption>Détail du motif floral</figcaption>
+    </figure>
+    <figure>
+      <img src="images/pave-chevron-3d-chantier.jpeg" alt="Chevron 3D - assemblage" />
+      <figcaption>Chevron 3D - assemblage</figcaption>
+    </figure>
+    <figure>
+      <img src="images/pave-chevron-3d-detail.jpeg" alt="Chevron 3D - détail" />
+      <figcaption>Chevron 3D - détail</figcaption>
+    </figure>
+  </div>
+</section>
+
+    <section id="devis" class="quote">
+      <div class="container">
+        <div class="section-head">
+          <h2>Estimez votre commande en quelques secondes</h2>
+          <p>
+            Choisissez votre modèle, entrez votre surface en m² et envoyez votre demande directement
+            sur WhatsApp.
+          </p>
+        </div>
+
+        <div class="quote-card">
+          <div class="form-grid">
+            <div>
+              <label for="modele">Modèle de pavé</label>
+              <select id="modele">
+                <option value="fleur">Pavé Fleur (Noir &amp; Gris)</option>
+                <option value="chevron">Pavé Chevron 3D (Rouge / Blanc / Gris)</option>
+              </select>
+            </div>
+            <div>
+              <label for="formule">Formule</label>
+              <select id="formule">
+                <option value="fourniture">Fourniture seule</option>
+                <option value="pose">Fourniture + Pose</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="surface">Surface (en m²)</label>
+          <input id="surface" type="number" min="1" step="0.5" placeholder="Ex. 45" />
+
+          <label class="checkline">
+            <input id="marge" type="checkbox" checked />
+            <span>Ajouter +5 % de marge de coupe (recommandé)</span>
+          </label>
+
+          <div class="summary">
+            <div class="summary-row">
+              <span>Prix unitaire</span>
+              <strong id="unite">5 000 FCFA / m²</strong>
+            </div>
+            <div class="summary-row">
+              <span>Surface à commander</span>
+              <strong id="zone">—</strong>
+            </div>
+            <div class="summary-row total">
+              <span>Estimation totale</span>
+              <strong id="total">—</strong>
+            </div>
+          </div>
+
+          <div class="actions" style="align-items:center;margin:18px 0 0;">
+            <a id="whatsapp" class="btn" href="https://wa.me/221773024530" target="_blank" rel="noopener">
+              Envoyer le devis sur WhatsApp
+            </a>
+            <select id="wa-numero" aria-label="Choisir le numéro WhatsApp" style="width:auto;margin:0;padding:11px 12px;">
+              <option value="221773024530">77 302 45 30</option>
+              <option value="221705710841">70 571 08 41</option>
+              <option value="221789513575">78 951 35 75</option>
+            </select>
+          </div>
+
+          <p class="note">
+            Estimation indicative calculée sur la base de vos tarifs affichés. Le transport et les
+            éventuels travaux préparatoires du terrain sont confirmés avec vous sur WhatsApp ou par
+            appel.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Parlons de votre projet</h2>
+        <p>Atelier artisanal de pavés — fourniture seule ou fourniture avec pose sur mesure.</p>
+        <p>Téléphone / WhatsApp : 77 302 45 30 • 70 571 08 41 • 78 951 35 75</p>
+        <div class="actions" style="justify-content:center;">
+          <a class="btn light" href="tel:+221773024530">Appeler 77 302 45 30</a>
+          <a class="btn light" href="tel:+221705710841">Appeler 70 571 08 41</a>
+          <a class="btn light" href="tel:+221789513575">Appeler 78 951 35 75</a>
+          <a id="wa-contact" class="btn orange" href="https://wa.me/221773024530" target="_blank" rel="noopener">
+            Discuter sur WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>Mosa — Vente &amp; pose de pavés</span>
+      <span>Contact : 77 302 45 30 / 70 571 08 41 / 78 951 35 75</span>
+      <span>© <span id="annee">2026</span> Mosa. Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <script>
+    const tarifs = {
+      fleur: { nom: "Pavé Fleur (Noir & Gris)", fourniture: 5000, pose: 6500 },
+      chevron: { nom: "Pavé Chevron 3D (Rouge / Blanc / Gris)", fourniture: 6000, pose: 7500 }
+    };
+
+    const modeleEl = document.getElementById("modele");
+    const formuleEl = document.getElementById("formule");
+    const surfaceEl = document.getElementById("surface");
+    const margeEl = document.getElementById("marge");
+    const waNumeroEl = document.getElementById("wa-numero");
+
+    const uniteEl = document.getElementById("unite");
+    const zoneEl = document.getElementById("zone");
+    const totalEl = document.getElementById("total");
+    const whatsappEl = document.getElementById("whatsapp");
+    const waContactEl = document.getElementById("wa-contact");
+
+    const formatFcfa = (n) =>
+      new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 0 }).format(n) + " FCFA";
+
+    function mettreAJour() {
+      const m = tarifs[modeleEl.value];
+      const taux = formuleEl.value === "pose" ? m.pose : m.fourniture;
+      const formuleTexte = formuleEl.value === "pose" ? "Fourniture + Pose" : "Fourniture seule";
+      const numero = waNumeroEl.value;
+
+      uniteEl.textContent = formatFcfa(taux) + " / m²";
+
+      const brut = parseFloat(surfaceEl.value);
+      const valide = Number.isFinite(brut) && brut > 0;
+
+      if (!valide) {
+        zoneEl.textContent = "—";
+        totalEl.textContent = "—";
+        const msgDefaut = encodeURIComponent(
+          "Bonjour Mosa, je souhaite obtenir un devis pour vos pavés."
+        );
+        whatsappEl.href = `https://wa.me/${numero}?text=${msgDefaut}`;
+        waContactEl.href = `https://wa.me/${numero}?text=${msgDefaut}`;
+        return;
+      }
+
+      const avecMarge = brut * (margeEl.checked ? 1.05 : 1);
+      const arrondie = Math.round(avecMarge * 100) / 100;
+      const total = Math.round(arrondie * taux);
+
+      zoneEl.textContent =
+        new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2 }).format(arrondie) + " m²";
+      totalEl.textContent = formatFcfa(total);
+
+      const margeTexte = margeEl.checked ? "avec marge +5 %" : "sans marge";
+      const message = encodeURIComponent(
+        `Bonjour Mosa, je souhaite un devis :\n` +
+        `• Modèle : ${m.nom}\n` +
+        `• Formule : ${formuleTexte}\n` +
+        `• Surface : ${brut} m² (${margeTexte}, soit ${arrondie} m²)\n` +
+        `• Estimation : ${formatFcfa(total)}`
+      );
+
+      whatsappEl.href = `https://wa.me/${numero}?text=${message}`;
+      waContactEl.href = `https://wa.me/${numero}?text=${message}`;
+    }
+
+    [modeleEl, formuleEl, surfaceEl, margeEl, waNumeroEl].forEach((el) =>
+      el.addEventListener("input", mettreAJour)
+    );
+
+    document.querySelectorAll(".choisir").forEach((lien) => {
+      lien.addEventListener("click", () => {
+        if (lien.dataset.modele) {
+          modeleEl.value = lien.dataset.modele;
+          mettreAJour();
+        }
+      });
+    });
+
+    document.getElementById("annee").textContent = new Date().getFullYear();
+    mettreAJour();
+  </script>
+</body>
+</html>
